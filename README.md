@@ -3,11 +3,15 @@ About armadillo-feedstock
 
 Feedstock license: [BSD-3-Clause](https://github.com/conda-forge/armadillo-feedstock/blob/main/LICENSE.txt)
 
-Home: http://arma.sourceforge.net
+Home: https://arma.sourceforge.net/
 
 Package license: Apache-2.0
 
 Summary: Armadillo C++ linear algebra library
+
+Development: https://gitlab.com/conradsnicta/armadillo-code
+
+Documentation: https://arma.sourceforge.net/docs.html
 
 Current build status
 ====================
