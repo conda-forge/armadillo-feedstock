@@ -52,7 +52,9 @@ about:
   repository: https://gitlab.com/conradsnicta/armadillo-code
   documentation: https://arma.sourceforge.net/docs.html
   license: Apache-2.0
-  license_file: LICENSE.txt
+  license_file:
+    - LICENSE.txt
+    - NOTICE.txt
   summary: Armadillo C++ linear algebra library
 
 extra:
