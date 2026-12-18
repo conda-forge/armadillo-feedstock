@@ -22,7 +22,7 @@ requirements:
     - if: unix
       then:
         - make
-        - pkg-config
+        - pkgconf
       else:
         - ninja
   host:
